@@ -5,6 +5,7 @@ const clickSound = new Audio('click.mp3');
 let calculation = []
 let accumulativeCalculation
 
+// function for when you click the buttons
 function calculate(button) {
     const value = button.textContent
     if (value === "CLEAR") {
