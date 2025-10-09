@@ -3,7 +3,7 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: mintcream;
+    background-color: lightblue;
     font-family: Arial, sans-serif;
 }
 
@@ -34,7 +34,7 @@ body {
 }
 
 button {
-    background-color: lightpink;
+    background-color: pink;
     border: none;
     color: black;
     width: 60px;
@@ -45,7 +45,7 @@ button {
 }
 
 button:hover {
-    background-color: pink;
+    background-color: lightpink;
 }
 
 button:active {
@@ -53,20 +53,20 @@ button:active {
 }
 
 #equals {
-    background-color: lightskyblue;
-    color: white;
+    background-color: lightgreen;
+    color: black;
 }
 
 #equals:hover {
-    background-color: deepskyblue;
+    background-color: greenyellow;
 }
 
 #clear {
-    background-color: lightcoral;
-    color: white;
+    background-color: yellow;
+    color: black;
     font-size: 15px;
 }
 
 #clear:hover {
-    background-color: indianred;
+    background-color: gold;
 }
