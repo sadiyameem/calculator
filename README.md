@@ -21,3 +21,7 @@ The challenge was making the sound work.
 # Credits
 https://www.youtube.com/watch?v=szDQX2dPmns
 https://pixabay.com/sound-effects/
+
+
+
+[![Athena Award Badge](https://img.shields.io/endpoint?url=https%3A%2F%2Faward.athena.hackclub.com%2Fapi%2Fbadge)](https://award.athena.hackclub.com?utm_source=readme)
