@@ -1,5 +1,6 @@
-const screenDisplay = document.querySelector('.screen')
-const buttons = document.querySelectorAll('button')
+const screenDisplay = document.querySelector('.screen');
+const buttons = document.querySelectorAll('button');
+const clickSound = new Audio('click.mp3');
 
 let calculation = []
 let accumulativeCalculation
@@ -19,4 +20,12 @@ function calculate(button) {
     }
 
 }
-buttons.forEach(button => button.addEventListener('click', () => calculate(button)))
+buttons.forEach(button => button.addEventListener('click', () => calculate(button)));
+
+// sound on buttons
+buttons.forEach(button => {
+    button.addEventListener("click", () => {
+        clickSound.currentTime = 0;
+        clickSound.play();
+    });
+});
