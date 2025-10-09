@@ -19,8 +19,8 @@ I learned how to make add sounds in my code.
 The challenge was making the sound work.
 
 # Credits
-https://www.youtube.com/watch?v=szDQX2dPmns
-https://pixabay.com/sound-effects/
+- https://www.youtube.com/watch?v=szDQX2dPmns
+- https://pixabay.com/sound-effects/
 
 
 
