@@ -3,21 +3,21 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: rgb(51,84,84);
+    background-color: mintcream;
     font-family: Arial, sans-serif;
 }
 
 .calculator {
-    background-color: rgb(211,211,211);
+    background-color: lavenderblush;
     padding: 20px;
     border-radius: 15px;
     box-shadow: 0 4px 10px rgb(0,0,0,0.3);
 }
 
 .screen {
-    width: 100%;
-    background-color: rgb(176,205,176);
-    color: white;
+    width: 95%;
+    background-color: lavender;
+    color: black;
     font-size: 36px;
     text-align: right;
     padding: 10px;
@@ -34,7 +34,7 @@ body {
 }
 
 button {
-    background-color: rgb(131,129,129);
+    background-color: lightpink;
     border: none;
     color: black;
     width: 60px;
@@ -42,32 +42,31 @@ button {
     border-radius: 10px;
     font-size: 20px;
     cursor: pointer;
-    transition: background 0.2s, transform 0.1s;
 }
 
 button:hover {
-    background-color: rgb(111,110,100);
+    background-color: pink;
 }
 
 button:active {
-    background-color: rgb(232,232,232);
+    background-color: pink;
 }
 
 #equals {
-    background-color: rgb(218,2,2);
+    background-color: lightskyblue;
     color: white;
 }
 
 #equals:hover {
-    background-color: rgb(198,1,1);
+    background-color: deepskyblue;
 }
 
 #clear {
-    background-color: rgb(252,226,27);
+    background-color: lightcoral;
     color: white;
-    font-size: 20px;
+    font-size: 15px;
 }
 
 #clear:hover {
-    background-color: rgb(252,201,17);
+    background-color: indianred;
 }
